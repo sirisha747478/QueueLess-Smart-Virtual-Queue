@@ -1,3 +1,4 @@
+
 package com.queueless.config;
 
 import com.queueless.websocket.QueueWebSocketHandler;
@@ -19,6 +20,8 @@ public class WebSocketConfig implements WebSocketConfigurer {
     @Override
     public void registerWebSocketHandlers(WebSocketHandlerRegistry registry) {
         registry.addHandler(queueWebSocketHandler, "/ws")
-                .setAllowedOriginPatterns("*");
+                .setAllowedOrigins(
+                        "https://queue-less-smart-virtual-queue.vercel.app"
+                );
     }
 }

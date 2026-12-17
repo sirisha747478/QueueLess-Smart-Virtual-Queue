@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*
+!.env.example
+target/
+*.log
+.idea/
+.vscode/
+
+backend/test-error.txt

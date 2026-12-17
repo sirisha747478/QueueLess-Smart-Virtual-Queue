@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none">
+  <defs>
+    <linearGradient id="panel" x1="35" y1="28" x2="310" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#EAF4F5"/><stop offset="1" stop-color="#D7E9EA"/></linearGradient>
+    <linearGradient id="phone" x1="208" y1="74" x2="274" y2="218" gradientUnits="userSpaceOnUse"><stop stop-color="#174F5B"/><stop offset="1" stop-color="#0B2631"/></linearGradient>
+  </defs>
+  <circle cx="184" cy="148" r="126" fill="url(#panel)"/>
+  <circle cx="65" cy="67" r="15" fill="#C6E0E2"/><circle cx="300" cy="228" r="10" fill="#B5D5D8"/>
+  <path d="M48 228h264" stroke="#A8C9CC" stroke-width="5" stroke-linecap="round"/>
+  <rect x="42" y="96" width="118" height="116" rx="12" fill="#fff" stroke="#C8DDE0" stroke-width="3"/>
+  <rect x="56" y="111" width="90" height="12" rx="6" fill="#DDEBED"/>
+  <rect x="56" y="134" width="90" height="58" rx="8" fill="#F1F7F7"/>
+  <text x="101" y="171" fill="#0F4C5C" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">A-024</text>
+  <path d="M69 202h63" stroke="#6F9EA5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="207" y="57" width="76" height="151" rx="17" fill="url(#phone)"/>
+  <rect x="213" y="69" width="64" height="125" rx="10" fill="#F8FCFC"/>
+  <rect x="233" y="62" width="24" height="3" rx="1.5" fill="#8FB4B9"/>
+  <circle cx="245" cy="177" r="7" fill="#DCEAEC"/>
+  <text x="245" y="92" fill="#55747A" font-family="Arial,sans-serif" font-size="8" text-anchor="middle">YOUR TOKEN</text>
+  <text x="245" y="126" fill="#0F4C5C" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">A-024</text>
+  <rect x="225" y="140" width="40" height="5" rx="2.5" fill="#C9DEE0"/>
+  <rect x="229" y="151" width="32" height="5" rx="2.5" fill="#DDEBED"/>
+  <path d="M175 222c-1-23 8-39 24-44 10-3 17 3 19 12l5 26" fill="#D58C69"/>
+  <path d="M169 226c2-25 11-39 29-42 13-2 22 5 24 18l3 24" fill="#2D7781"/>
+  <circle cx="190" cy="155" r="23" fill="#D99A79"/>
+  <path d="M168 153c1-19 12-31 28-29 13 1 21 12 20 25-8-2-15-7-20-13-5 10-15 15-28 17Z" fill="#253E46"/>
+  <path d="M174 176c-8 8-13 20-14 36l-2 16h47l-1-23c-1-15-9-25-21-29Z" fill="#4B9198"/>
+  <path d="M155 221h77" stroke="#0F4C5C" stroke-width="5" stroke-linecap="round"/>
+  <path d="M291 93l8 8 16-18" stroke="#2C8B75" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="305" cy="92" r="24" stroke="#9CCFC5" stroke-width="5"/>
+</svg>

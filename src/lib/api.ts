@@ -1,3 +1,10 @@
+
+const API_BASE_URL = (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/+$/, '');
+
+function getApiUrl(path: string): string {
+  return `${API_BASE_URL}${path.startsWith('/') ? path : `/${path}`}`;
+}
+
 export class ApiError extends Error {
   status: number;
   code: string;
@@ -29,14 +36,16 @@ export async function apiRequest<T>(
   const headers: Record<string, string> = {
     Accept: 'application/json',
   };
+
   if (options?.body !== undefined) {
     headers['Content-Type'] = 'application/json';
   }
+
   if (token) {
     headers.Authorization = `Bearer ${token}`;
   }
 
-  const response = await fetch(path, {
+  const response = await fetch(getApiUrl(path), {
     method: options?.method ?? 'GET',
     headers,
     body: options?.body !== undefined ? JSON.stringify(options.body) : undefined,
@@ -46,13 +55,15 @@ export async function apiRequest<T>(
   if (!response.ok) {
     let message = `Request failed (${response.status}).`;
     let code = 'REQUEST_FAILED';
+
     try {
       const parsed = (await response.json()) as { error?: string; code?: string };
       if (parsed.error) message = parsed.error;
       if (parsed.code) code = parsed.code;
     } catch {
-      // keep default message
+      // Keep default message
     }
+
     throw new ApiError(response.status, message, code);
   }
 
@@ -62,16 +73,21 @@ export async function apiRequest<T>(
 export async function apiDownloadText(path: string, filename: string): Promise<void> {
   const token = tokenProvider();
   const headers: Record<string, string> = {};
+
   if (token) {
     headers.Authorization = `Bearer ${token}`;
   }
-  const response = await fetch(path, { headers });
+
+  const response = await fetch(getApiUrl(path), { headers });
+
   if (!response.ok) {
     throw new ApiError(response.status, 'Unable to export file right now.');
   }
+
   const blob = await response.blob();
   const url = URL.createObjectURL(blob);
   const anchor = document.createElement('a');
+
   anchor.href = url;
   anchor.download = filename;
   document.body.appendChild(anchor);
